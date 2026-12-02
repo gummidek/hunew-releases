@@ -1,9 +1,9 @@
 {
   "product": "hunew-desktop",
-  "version": "1.0.70",
+  "version": "1.0.71",
   "released": "2026-12-02",
-  "asset": "HUNEW-Setup-1.0.70.exe",
-  "url": "https://github.com/gummidek/hunew-releases/releases/download/v1.0.70/HUNEW-Setup-1.0.70.exe",
-  "sha256": "e4a00cf16de97a79872c381f605094c5ee58f06142bb115f763ee310d8cb5193",
-  "notes": "HUNEW 1.0.70: cteni, zapis, format a nacteni MAGIC podle sektoru z databaze Locku (Sklar 5, Horal 10, jiny hotel) bez overovani sektoru 0, funguje i Assa; Card Lab cte blok hotelu spravne (164 = chybi klic hotelu, 167 = zadna karta); tlacitko Odeslat diagnostiku podpore (Card Lab, O programu) a automaticke odeslani pri chybe na licence.chytrezamky.com bez kodu hotelu, hesel a MAGIC; obsahuje 1.0.69."
+  "asset": "HUNEW-Setup-1.0.71.exe",
+  "url": "https://github.com/gummidek/hunew-releases/releases/download/v1.0.71/HUNEW-Setup-1.0.71.exe",
+  "sha256": "f65cdcc0070a5566bae65496787eba2528fadd2e9d4879a41b19fd5edfc2a693",
+  "notes": "HUNEW 1.0.71: okno Vyvojar se otevre hned a hledani Chameleonu, Proxmarku a Pythonu bezi na pozadi; Horal diagnostika, pripojeni enkoderu a vzdalena podpora uz nezamrzaji okno; obsahuje 1.0.70 (sektor z databaze, diagnostika pro podporu)."
 }
