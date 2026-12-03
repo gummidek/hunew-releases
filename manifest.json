@@ -1,9 +1,9 @@
 {
   "product": "hunew-desktop",
-  "version": "1.0.71",
-  "released": "2026-12-02",
-  "asset": "HUNEW-Setup-1.0.71.exe",
-  "url": "https://github.com/gummidek/hunew-releases/releases/download/v1.0.71/HUNEW-Setup-1.0.71.exe",
-  "sha256": "f65cdcc0070a5566bae65496787eba2528fadd2e9d4879a41b19fd5edfc2a693",
-  "notes": "HUNEW 1.0.71: okno Vyvojar se otevre hned a hledani Chameleonu, Proxmarku a Pythonu bezi na pozadi; Horal diagnostika, pripojeni enkoderu a vzdalena podpora uz nezamrzaji okno; obsahuje 1.0.70 (sektor z databaze, diagnostika pro podporu)."
+  "version": "1.0.72",
+  "released": "2026-12-03",
+  "asset": "HUNEW-Setup-1.0.72.exe",
+  "url": "https://github.com/gummidek/hunew-releases/releases/download/v1.0.72/HUNEW-Setup-1.0.72.exe",
+  "sha256": "2dcefed425c8b12e35619a4ef56ca383caf12a5a4659b2ce2c96b64ad947edbe",
+  "notes": "HUNEW 1.0.72: hostovska karta skrinky a RoomIP na sektoru z databaze Locku (sektor 1-15, napr. Sklar 5, Horal 10) pres ReadMessage a KeyCard bez sektoru 0; RoomIP se cte z H_Room; RPass se pred zapisem bere z zive tabulky; novy Hune.App, Hune.EncoderHost, Hune.Contracts, Hune.Core a Hune.Import; obsahuje 1.0.71."
 }
